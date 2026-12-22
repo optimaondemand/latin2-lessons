@@ -1,0 +1,12 @@
+Orpheus apud Inferos (Latin 2 S2, Lesson 2.08)
+Engine: lib/inferi.js (built from fourday/latin/games/inferi/inferi.src.js + the shared kit of castra.js). three.js r158 (MIT).
+cerberus.glb: built from a 3D scan of the Jennings Dog (a Roman marble Molossian hound, 2nd century CE, British Museum).
+  Scan: "Molossian Hound" by Ashley (Pink_Iguanas), Thingiverse thing 1642561; leveled version "Molossian Hound (the Jennings Dog)" by
+  Richard Pollitt (Docfaust), Thingiverse thing 2090089, Creative Commons Attribution (CC BY); file from archive.org/details/thingiverse-2090089.
+  Our changes: plinth removed, two more heads added from the same head, eyes added, reduced for the web.
+Cave, boat, thrones, rock textures: made in code. No downloaded textures.
+People (the shades, Tantalus, Sisyphus, Pluto, Proserpina, Charon, Eurydice): MakeHuman / MPFB characters (CC0 assets: base mesh, skins, hair, eyes).
+  Tunics, togas, mantles, the peplos, belt, pins and fillet are modeled by us (build_shade.py, build_eurydice.py).
+Sounds and music (s2/games/audio): generated for this project with ElevenLabs (sound effects v3, music v2.5). No spoken words.
+harp1-3.mp3 (right answers): our own phrases in A minor, synthesized by fourday/latin/games/inferi/make_harp.py.
+Star story of the lyre: Hyginus, Astronomica 2.7 (the Muses set the lyre of Orpheus among the stars).

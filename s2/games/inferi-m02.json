@@ -1,0 +1,396 @@
+{
+ "title": "Orpheus apud Īnferōs",
+ "where": "Latin 2 · Module 2 · Lesson 2.08 · Orpheus in the Underworld",
+ "luca": "img/luca/",
+ "audio": {
+  "amb": "games/audio/inferi-ambience.mp3",
+  "lyre": [
+   "games/audio/harp1.mp3",
+   "games/audio/harp2.mp3",
+   "games/audio/harp3.mp3"
+  ],
+  "whine": "games/audio/cerberus.mp3",
+  "boat": "games/audio/boat.mp3",
+  "sigh": "games/audio/vale.mp3",
+  "finale": "games/audio/orpheus-finale.mp3",
+  "stars": "games/audio/lyra-stars.mp3"
+ },
+ "stations": [
+  {
+   "id": "umbrae",
+   "kind": "umbrae",
+   "x": 0,
+   "z": 37,
+   "stop": 39.2,
+   "word": "umbrae",
+   "mean": "the shades",
+   "label": "the shades of the dead",
+   "la": "Umbrae dīcunt ___ vīvum in rēgnō īnferōrum esse.",
+   "en": "The shades say that a living man is in the kingdom of the dead.",
+   "ans": "virum",
+   "opts": {
+    "vir": "vir is the nominative. The subject of a report goes into the accusative.",
+    "virō": "virō is the dative or ablative. The subject of a report goes into the accusative, and vīvum agrees with it."
+   },
+   "why": "The subject of an indirect statement is accusative: virum vīvum.",
+   "react": "The shades drift aside and let the living man pass.",
+   "forms": {
+    "btn": "See all the forms of vir",
+    "head": "vir, virī m.: man",
+    "cols": [
+     "",
+     "Singular",
+     "Plural"
+    ],
+    "rows": [
+     [
+      "Nominative",
+      "vir",
+      "virī"
+     ],
+     [
+      "Genitive",
+      "virī",
+      "virōrum"
+     ],
+     [
+      "Dative",
+      "virō",
+      "virīs"
+     ],
+     [
+      "Accusative",
+      "virum",
+      "virōs"
+     ],
+     [
+      "Ablative",
+      "virō",
+      "virīs"
+     ]
+    ],
+    "note": "In a report, the one who does the action is accusative."
+   }
+  },
+  {
+   "id": "flumen",
+   "kind": "flumen",
+   "x": 0,
+   "z": 14.4,
+   "stop": 15.6,
+   "reach": 9,
+   "word": "flūmen",
+   "mean": "the river",
+   "label": "the river and the ferryman",
+   "la": "Orpheus dīcit sē coniugem ___.",
+   "en": "Orpheus says that he is seeking his wife.",
+   "ans": "petere",
+   "opts": {
+    "petit": "petit is an ordinary verb, \"he seeks\". After dīcit, the verb of the report must be an infinitive.",
+    "petīvisse": "petīvisse is the perfect infinitive, \"that he has sought\". He is seeking her now: same time needs the present infinitive."
+   },
+   "why": "Same time as dīcit: the present infinitive, petere.",
+   "react": "The ferryman takes the living man into his boat.",
+   "forms": {
+    "btn": "See the infinitives of petō",
+    "head": "petō, petere, petīvī, petītum: to seek",
+    "cols": [
+     "",
+     "Active",
+     "Passive"
+    ],
+    "rows": [
+     [
+      "Present (same time)",
+      "petere",
+      "petī"
+     ],
+     [
+      "Perfect (before)",
+      "petīvisse",
+      "petītus, -a, -um esse"
+     ],
+     [
+      "Future (after)",
+      "petītūrus, -a, -um esse",
+      "(not used this year)"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "canis",
+   "kind": "canis",
+   "x": 3.0,
+   "z": -5.6,
+   "stop": -2.6,
+   "reach": 12,
+   "word": "canis",
+   "mean": "the dog",
+   "label": "the three-headed dog",
+   "la": "Orpheus scit carmen suum ā cane ___.",
+   "en": "Orpheus knows that his song is heard by the dog.",
+   "ans": "audīrī",
+   "opts": {
+    "audīre": "audīre is active, \"to hear\". The song does not hear: it is heard (ā cane, by the dog). Use the passive infinitive.",
+    "audītum": "audītum alone is a participle, not an infinitive. \"Is heard\" at the same time needs the present passive infinitive."
+   },
+   "why": "\"Is heard by the dog\": present passive infinitive, audīrī.",
+   "react": "The three heads sink down, and the guard dog sleeps.",
+   "forms": {
+    "btn": "See the infinitives of audiō",
+    "head": "audiō, audīre, audīvī, audītum: to hear",
+    "cols": [
+     "",
+     "Active",
+     "Passive"
+    ],
+    "rows": [
+     [
+      "Present (same time)",
+      "audīre",
+      "audīrī"
+     ],
+     [
+      "Perfect (before)",
+      "audīvisse",
+      "audītus, -a, -um esse"
+     ],
+     [
+      "Future (after)",
+      "audītūrus, -a, -um esse",
+      "(not used this year)"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "thronus",
+   "kind": "thronus",
+   "x": 0,
+   "z": -33.4,
+   "stop": -40.6,
+   "reach": 13,
+   "word": "rēx et rēgīna",
+   "mean": "the king and queen",
+   "label": "the throne of Pluto and Proserpina",
+   "la": "Plūtō et Prōserpina crēdēbant dolōrem Orpheī ___ esse.",
+   "en": "Pluto and Proserpina believed that Orpheus's grief was great.",
+   "ans": "magnum",
+   "opts": {
+    "magnus": "magnus is the nominative. Inside a report the adjective agrees with its accusative subject, dolōrem.",
+    "magnam": "magnam is feminine. dolor is masculine, so the adjective with dolōrem is masculine too."
+   },
+   "why": "The adjective agrees with dolōrem: accusative, masculine, singular.",
+   "react": "The king and queen call Eurydice from among the shades.",
+   "forms": {
+    "btn": "See the forms of magnus",
+    "head": "magnus, magna, magnum: great",
+    "cols": [
+     "Singular",
+     "Masculine",
+     "Feminine",
+     "Neuter"
+    ],
+    "rows": [
+     [
+      "Nominative",
+      "magnus",
+      "magna",
+      "magnum"
+     ],
+     [
+      "Accusative",
+      "magnum",
+      "magnam",
+      "magnum"
+     ]
+    ],
+    "note": "dolor, dolōris is masculine. In a report its adjective is accusative."
+   }
+  },
+  {
+   "id": "eurydice",
+   "kind": "eurydice",
+   "x": 2.6,
+   "z": -28.5,
+   "stop": -40.6,
+   "reach": 9,
+   "word": "Eurydicē",
+   "mean": "Eurydice",
+   "label": "Eurydice",
+   "la": "Plūtō dīxit Eurydicēn ad lūcem ___ esse.",
+   "en": "Pluto said that Eurydice would come to the light.",
+   "ans": "ventūram",
+   "opts": {
+    "ventūrum": "ventūrum is masculine. The participle agrees with Eurydicēn: feminine.",
+    "ventūra": "ventūra is the nominative. The participle agrees with the accusative subject, Eurydicēn."
+   },
+   "why": "Future infinitive, agreeing with Eurydicēn: ventūram esse.",
+   "react": "Eurydice will follow you now. Climb, and do not look back.",
+   "forms": {
+    "btn": "See the infinitives of veniō",
+    "head": "veniō, venīre, vēnī, ventum: to come",
+    "cols": [
+     "",
+     "Active",
+     "Passive"
+    ],
+    "rows": [
+     [
+      "Present (same time)",
+      "venīre",
+      "(none)"
+     ],
+     [
+      "Perfect (before)",
+      "vēnisse",
+      "(none)"
+     ],
+     [
+      "Future (after)",
+      "ventūrus, -a, -um esse",
+      "(not used this year)"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "lex",
+   "kind": "lex",
+   "x": 10,
+   "z": -47,
+   "stop": -49.4,
+   "word": "lēx",
+   "mean": "the law",
+   "label": "the law of the climb",
+   "la": "Orpheus sciēbat Plūtōnem coniugem eī ___.",
+   "en": "Orpheus knew that Pluto had given his wife back to him.",
+   "ans": "reddidisse",
+   "opts": {
+    "reddere": "reddere is the present infinitive: \"was giving back\", at the same time. The gift came before: use the perfect.",
+    "redditūrum esse": "redditūrum esse is the future infinitive: \"would give back\", later. The gift came before: use the perfect."
+   },
+   "why": "Before the knowing: the perfect infinitive, reddidisse.",
+   "react": "Far above, a faint light begins to show.",
+   "forms": {
+    "btn": "See the infinitives of reddō",
+    "head": "reddō, reddere, reddidī, redditum: to give back",
+    "cols": [
+     "",
+     "Active",
+     "Passive"
+    ],
+    "rows": [
+     [
+      "Present (same time)",
+      "reddere",
+      "reddī"
+     ],
+     [
+      "Perfect (before)",
+      "reddidisse",
+      "redditus, -a, -um esse"
+     ],
+     [
+      "Future (after)",
+      "redditūrus, -a, -um esse",
+      "(not used this year)"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "vestigia",
+   "kind": "vestigia",
+   "x": 10,
+   "z": -62,
+   "stop": -64.4,
+   "word": "vestīgia",
+   "mean": "footsteps",
+   "label": "the footsteps behind you",
+   "la": "Orpheus putābat ___ vestīgia coniugis nōn audīre.",
+   "en": "Orpheus thought that he (Orpheus himself) did not hear the footsteps of his wife.",
+   "ans": "sē",
+   "opts": {
+    "eum": "eum would mean another man. When the speaker or thinker means himself, Latin uses sē.",
+    "suum": "suum means \"his own\" and needs a noun to describe. The subject of the report is the pronoun sē."
+   },
+   "why": "The thinker means himself: sē.",
+   "react": "Pale footprints show on the steps behind you. She is there.",
+   "forms": {
+    "btn": "See sē and eum",
+    "head": "sē or eum?",
+    "cols": [
+     "Latin",
+     "Who is meant",
+     "English"
+    ],
+    "rows": [
+     [
+      "Orpheus putat sē audīre.",
+      "Orpheus himself",
+      "Orpheus thinks that he (Orpheus) hears."
+     ],
+     [
+      "Orpheus putat eum audīre.",
+      "another man",
+      "Orpheus thinks that he (someone else) hears."
+     ],
+     [
+      "Eurydicē scit sē amārī.",
+      "Eurydice herself",
+      "Eurydice knows that she is loved."
+     ]
+    ],
+    "note": "suus, sua, suum means \"his own, her own\" and goes with a noun: coniugem suam."
+   }
+  },
+  {
+   "id": "lumen",
+   "kind": "lumen",
+   "x": 10,
+   "z": -79.5,
+   "stop": -81.2,
+   "reach": 9,
+   "word": "lūmen",
+   "mean": "the light",
+   "label": "the light of the sky",
+   "la": "Orpheus sciēbat sē coniugem suam iterum ___.",
+   "en": "Orpheus knew that he had lost his wife a second time.",
+   "ans": "āmīsisse",
+   "opts": {
+    "āmittere": "āmittere is the present infinitive: \"was losing\", at the same time. She is already gone: use the perfect.",
+    "āmissam esse": "āmissam esse is passive: \"had been lost\". Here Orpheus (sē) did the losing: use the perfect active."
+   },
+   "why": "Before the knowing, and active: āmīsisse.",
+   "react": "Orpheus stands alone in the light of the upper world.",
+   "forms": {
+    "btn": "See the infinitives of āmittō",
+    "head": "āmittō, āmittere, āmīsī, āmissum: to lose",
+    "cols": [
+     "",
+     "Active",
+     "Passive"
+    ],
+    "rows": [
+     [
+      "Present (same time)",
+      "āmittere",
+      "āmittī"
+     ],
+     [
+      "Perfect (before)",
+      "āmīsisse",
+      "āmissus, -a, -um esse"
+     ],
+     [
+      "Future (after)",
+      "āmissūrus, -a, -um esse",
+      "(not used this year)"
+     ]
+    ]
+   }
+  }
+ ]
+}
