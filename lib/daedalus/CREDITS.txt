@@ -1,0 +1,45 @@
+DAEDALUS ET ICARUS (Latin 2 S2, Module 8, Lesson 8.08) : everything the game loads, and where it came from.
+Nothing was downloaded for this game. No paid service was used. No recording of a voice or of anything else is in it.
+
+FIGURES (lib/daedalus/)
+daedalus_rig.glb, icarus_rig.glb : the two figures of the cast sheet approved by David on 2026-12-29 (cast/daedalus_alis.glb, cast/icarus_alis.glb),
+  exported with their skeletons by build_rig_daedalus.py (a copy of build_figure_daedalus.py; only its "if RIG:" block differs, see rig_block.py).
+  People: MakeHuman / MPFB2 (CC0). Daedalus's skin: MakeHuman community skin "old slavic male with beard" by jartur69 (CC0). Icarus's skin: MakeHuman
+  "young caucasian male" (CC0). Hair "short02", eyes, brows and lashes: MakeHuman (CC0). Tunics, belt, shoes, mallet, wings, straps and harness:
+  modeled for this project by the builder script. Cloth, wood, leather, thread, wax and feather pictures: drawn by the builder script (no photographs).
+daedalus_rig.json, icarus_rig.json : numbers written by the same script (joint places, the turns of the approved "wings" pose).
+wing.glb : the approved wing model (cast/wing.glb), used for the boy's wings lying on the bench.
+far_piscator.glb, far_pastor.glb, far_arator.glb : the fisherman, shepherd and plowman of the same cast sheet, thinned to about 5,000 triangles with
+  256 px pictures by make_far.py. They are NOT approved for a close view and are shown only as small figures on the strand far below (never nearer
+  than about 50 m). Set "onlookers": false in the config to leave them out.
+
+TEXTURES (lib/daedalus/tex/; all were already on this machine in the other Optima games; nothing was downloaded)
+Poly Haven, CC0 1.0, polyhaven.com:
+  rock_face_diff_1k.jpg (1024 px)                 cliff rock, coping stones            (color); mossy_rock_nor_gl_1k.jpg (1024 px) its relief
+  aerial_rocks_02_diff_1k.jpg + _nor_gl (1024)    hills of Crete, the islands
+  raked_dirt_diff_1k.jpg + _nor_gl (1024)         the beaten earth of the terrace
+  white_rough_plaster_diff_1k.jpg + _nor_gl (1024) walls of the house (outer faces, wall tops), paved walks, the low wall
+  plank_flooring_02_diff_2k.jpg + _nor_gl (2048)  the workbench, the shelf
+  weathered_planks_diff_1k.jpg (1024)             the door, the lean-to roof
+  bark_brown_02_diff_1k.jpg (1024)                posts
+  aerial_beach_01_diff_1k.jpg + _nor_gl (1024)    the strand, the shore of Icaria
+  clay_roof_tiles_diff_1k.jpg + _nor_gl (1024)    the roofs of the house (round 2)
+  beige_wall_001_diff_2k.jpg (2048)               columns, door frame, coping and cornice (round 2)
+Drawn by the game itself, geometric Greek ornament only, no figure scenes (round 2): the painted wall (1024 x 2048 px for 2 m x 3.5 m: black plinth,
+  red dado, meander, running wave), the meander frieze over the open side (2048 x 256 px for 4 m), the palmette antefix (512 x 640 px for 22 x 27 cm),
+  the surf (512 x 64 px, far off only).
+THE PAINTED ROUNDEL on the south wall (lib/daedalus/tex/hephaistos-roundel.webp, 1746 x 1746 px for 1.1 m): a real photograph, cut to the circle of
+  its own meander border, nothing redrawn or recolored. Hephaistos hands Thetis the armor of Achilles. Interior of an Attic red-figure cup (kylix) by the
+  Foundry Painter, about 490 to 480 BCE. Berlin, Antikensammlung F 2294. Wikimedia Commons, "File:Hephaistos Thetis at Kylix by the Foundry Painter
+  Antikensammlung Berlin F2294.jpg", https://commons.wikimedia.org/wiki/File:Hephaistos_Thetis_at_Kylix_by_the_Foundry_Painter_Antikensammlung_Berlin_F2294.jpg
+  License: Public domain (credited on Commons to: Foundry Painter, name vase). Fetched by the lead on 2026-12-30 with David's OK; source kept in
+  games/daedalus/wall-art-src/ with SOURCE.txt.
+three.js examples (MIT license, github.com/mrdoob/three.js): waternormals.jpg (1024 px), the relief of the sea.
+Drawn by the game itself: the sky, the sun and its glow, the soft shadows under the figures.
+
+SOUNDS (s2/games/audio/daedalus-*.mp3) : all made by make_sounds.py from filtered noise and plain tones:
+  sea, wind, wings (loops); rustle, breeze, rise, fall, lament, icaria, end; three small chimes for a right answer. No speech, no Latin audio.
+
+CODE : three.min.js and gltf-loader.js (three.js r158, MIT) already in lib/; the game kit shared with castra.js, inferi.js and rhodanus.js.
+TEXT : Ovid, Metamorphoses 8.183 to 235. Two short quotations of Ovid's own words (8.186, 8.206) are checked by daedalus_cfg.py against the Latin Library
+  text saved in sources-raw/ovid.met8.shtml.html; every other line of Latin on screen is a sentence of the course's own adapted readings (Lessons 8.06, 8.08).

@@ -1,0 +1,403 @@
+{
+ "name": "icarus",
+ "U": 0.871,
+ "H": 1.4371,
+ "wing": {
+  "L": {
+   "n": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "trail": [
+    -0.09454,
+    -0.99552,
+    -0.0
+   ],
+   "aout": [
+    0.99552,
+    -0.09454,
+    -0.0
+   ],
+   "S": [
+    0.15672,
+    1.12781,
+    0.01459
+   ],
+   "E": [
+    0.35507,
+    1.10527,
+    0.00409
+   ],
+   "W": [
+    0.55855,
+    1.08965,
+    0.00767
+   ],
+   "T": [
+    0.70723,
+    1.03827,
+    0.01515
+   ],
+   "s0": 0.24,
+   "off": [
+    0.097,
+    0.072,
+    0.063,
+    0.077
+   ]
+  },
+  "R": {
+   "n": [
+    -0.0,
+    0.0,
+    -1.0
+   ],
+   "trail": [
+    0.09454,
+    -0.99552,
+    -0.0
+   ],
+   "aout": [
+    -0.99552,
+    -0.09454,
+    -0.0
+   ],
+   "S": [
+    -0.15672,
+    1.12781,
+    0.01459
+   ],
+   "E": [
+    -0.35507,
+    1.10527,
+    0.00409
+   ],
+   "W": [
+    -0.55855,
+    1.08965,
+    0.00767
+   ],
+   "T": [
+    -0.70723,
+    1.03827,
+    0.01515
+   ],
+   "s0": 0.24,
+   "off": [
+    0.097,
+    0.072,
+    0.063,
+    0.077
+   ]
+  }
+ },
+ "wings_check": {
+  "feather_points_inside_figure": 0,
+  "nearest_feather_to_figure_m": 0.0061
+ },
+ "pose": [
+  [
+   "upperarm01.L",
+   [
+    -0.001144,
+    -0.01147,
+    0.556131,
+    0.831014
+   ]
+  ],
+  [
+   "lowerarm01.L",
+   [
+    0.035216,
+    0.039556,
+    0.606125,
+    0.793604
+   ]
+  ],
+  [
+   "upperarm01.R",
+   [
+    -0.001144,
+    0.01147,
+    -0.556131,
+    0.831014
+   ]
+  ],
+  [
+   "lowerarm01.R",
+   [
+    0.035216,
+    -0.039556,
+    -0.606125,
+    0.793604
+   ]
+  ],
+  [
+   "head",
+   [
+    0.020524,
+    0.0,
+    -0.0,
+    0.999789
+   ]
+  ]
+ ],
+ "dirs": {
+  "root": [
+   0.0,
+   0.11001,
+   0.99393
+  ],
+  "pelvis.L": [
+   0.99544,
+   0.02289,
+   -0.09256
+  ],
+  "upperleg01.L": [
+   0.04379,
+   -0.93361,
+   0.35561
+  ],
+  "upperleg02.L": [
+   0.09958,
+   -0.99361,
+   0.05313
+  ],
+  "lowerleg01.L": [
+   0.14039,
+   -0.98647,
+   -0.0847
+  ],
+  "lowerleg02.L": [
+   0.1108,
+   -0.99169,
+   -0.06534
+  ],
+  "foot.L": [
+   0.02632,
+   -0.46287,
+   0.88603
+  ],
+  "pelvis.R": [
+   -0.99544,
+   0.02289,
+   -0.09256
+  ],
+  "upperleg01.R": [
+   -0.04379,
+   -0.93361,
+   0.35561
+  ],
+  "upperleg02.R": [
+   -0.09958,
+   -0.99361,
+   0.05313
+  ],
+  "lowerleg01.R": [
+   -0.14039,
+   -0.98647,
+   -0.0847
+  ],
+  "lowerleg02.R": [
+   -0.1108,
+   -0.99169,
+   -0.06534
+  ],
+  "foot.R": [
+   -0.02632,
+   -0.46287,
+   0.88603
+  ],
+  "spine05": [
+   0.0,
+   0.94107,
+   -0.33821
+  ],
+  "spine04": [
+   0.0,
+   0.9898,
+   0.14249
+  ],
+  "spine03": [
+   0.0,
+   0.99755,
+   -0.07
+  ],
+  "spine02": [
+   0.0,
+   0.96872,
+   -0.24817
+  ],
+  "breast.L": [
+   0.42299,
+   -0.0827,
+   0.90235
+  ],
+  "breast.R": [
+   -0.42299,
+   -0.0827,
+   0.90235
+  ],
+  "spine01": [
+   0.0,
+   0.93411,
+   0.35698
+  ],
+  "clavicle.L": [
+   0.97939,
+   0.20066,
+   -0.02292
+  ],
+  "shoulder01.L": [
+   0.75092,
+   -0.64975,
+   -0.11807
+  ],
+  "upperarm01.L": [
+   0.28731,
+   -0.95765,
+   -0.01915
+  ],
+  "upperarm02.L": [
+   0.26779,
+   -0.95927,
+   -0.08998
+  ],
+  "lowerarm01.L": [
+   0.21288,
+   -0.96764,
+   0.13547
+  ],
+  "lowerarm02.L": [
+   0.16175,
+   -0.98056,
+   0.11106
+  ],
+  "wrist.L": [
+   0.12209,
+   -0.944,
+   0.30654
+  ],
+  "clavicle.R": [
+   -0.97939,
+   0.20066,
+   -0.02292
+  ],
+  "shoulder01.R": [
+   -0.75092,
+   -0.64975,
+   -0.11807
+  ],
+  "upperarm01.R": [
+   -0.28731,
+   -0.95765,
+   -0.01915
+  ],
+  "upperarm02.R": [
+   -0.26779,
+   -0.95927,
+   -0.08998
+  ],
+  "lowerarm01.R": [
+   -0.21288,
+   -0.96764,
+   0.13547
+  ],
+  "lowerarm02.R": [
+   -0.16175,
+   -0.98056,
+   0.11106
+  ],
+  "wrist.R": [
+   -0.12209,
+   -0.944,
+   0.30654
+  ],
+  "neck01": [
+   0.00574,
+   0.87662,
+   0.48114
+  ],
+  "neck02": [
+   0.00246,
+   0.97765,
+   0.21022
+  ],
+  "neck03": [
+   -0.0101,
+   0.70289,
+   0.71122
+  ],
+  "head": [
+   -0.0,
+   0.99996,
+   0.00891
+  ]
+ },
+ "feet": -0.009,
+ "top": 1.4591,
+ "meshes": [
+  "icarus_belt",
+  "icarus_body",
+  "icarus_eyebrow001",
+  "icarus_eyelashes01",
+  "icarus_harness_band",
+  "icarus_harness_shoulderL",
+  "icarus_harness_shoulderR",
+  "icarus_high-poly",
+  "icarus_lining",
+  "icarus_shoes",
+  "icarus_short02",
+  "icarus_strapL_arm_a",
+  "icarus_strapL_arm_b",
+  "icarus_strapL_fore_a",
+  "icarus_strapL_fore_b",
+  "icarus_strapR_arm_a",
+  "icarus_strapR_arm_b",
+  "icarus_strapR_fore_a",
+  "icarus_strapR_fore_b",
+  "icarus_tunic",
+  "icarus_tunictop",
+  "icarus_tunictopneck",
+  "icarus_wingL_arm_c0",
+  "icarus_wingL_arm_c1",
+  "icarus_wingL_fore_c0",
+  "icarus_wingL_fore_c1",
+  "icarus_wingL_fore_c2",
+  "icarus_wingL_fore_c3",
+  "icarus_wingL_hand_c0",
+  "icarus_wingL_hand_c1",
+  "icarus_wingL_hand_c2",
+  "icarus_wingL_hand_c3",
+  "icarus_wingL_thread_arm_lo",
+  "icarus_wingL_thread_arm_up",
+  "icarus_wingL_thread_fore_lo",
+  "icarus_wingL_thread_fore_up",
+  "icarus_wingL_thread_hand_lo",
+  "icarus_wingL_thread_hand_up",
+  "icarus_wingL_wax_arm",
+  "icarus_wingL_wax_fore",
+  "icarus_wingL_wax_hand",
+  "icarus_wingR_arm_c0",
+  "icarus_wingR_arm_c1",
+  "icarus_wingR_fore_c0",
+  "icarus_wingR_fore_c1",
+  "icarus_wingR_fore_c2",
+  "icarus_wingR_fore_c3",
+  "icarus_wingR_hand_c0",
+  "icarus_wingR_hand_c1",
+  "icarus_wingR_hand_c2",
+  "icarus_wingR_hand_c3",
+  "icarus_wingR_thread_arm_lo",
+  "icarus_wingR_thread_arm_up",
+  "icarus_wingR_thread_fore_lo",
+  "icarus_wingR_thread_fore_up",
+  "icarus_wingR_thread_hand_lo",
+  "icarus_wingR_thread_hand_up",
+  "icarus_wingR_wax_arm",
+  "icarus_wingR_wax_fore",
+  "icarus_wingR_wax_hand"
+ ],
+ "tris": 124154
+}

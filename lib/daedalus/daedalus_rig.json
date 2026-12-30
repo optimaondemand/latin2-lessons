@@ -1,0 +1,394 @@
+{
+ "name": "daedalus",
+ "U": 1.0392,
+ "H": 1.7147,
+ "wing": {
+  "L": {
+   "n": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "trail": [
+    -0.05799,
+    -0.99832,
+    -0.0
+   ],
+   "aout": [
+    0.99832,
+    -0.05799,
+    -0.0
+   ],
+   "S": [
+    0.19199,
+    1.38323,
+    0.01149
+   ],
+   "E": [
+    0.43328,
+    1.37137,
+    -2e-05
+   ],
+   "W": [
+    0.67421,
+    1.35521,
+    0.00321
+   ],
+   "T": [
+    0.85025,
+    1.29469,
+    0.00868
+   ],
+   "s0": 0.24,
+   "off": [
+    0.117,
+    0.081,
+    0.075,
+    0.091
+   ]
+  },
+  "R": {
+   "n": [
+    -0.0,
+    0.0,
+    -1.0
+   ],
+   "trail": [
+    0.05799,
+    -0.99832,
+    -0.0
+   ],
+   "aout": [
+    -0.99832,
+    -0.05799,
+    -0.0
+   ],
+   "S": [
+    -0.19199,
+    1.38323,
+    0.01149
+   ],
+   "E": [
+    -0.43328,
+    1.37137,
+    -2e-05
+   ],
+   "W": [
+    -0.67421,
+    1.35521,
+    0.00321
+   ],
+   "T": [
+    -0.85025,
+    1.29469,
+    0.00868
+   ],
+   "s0": 0.24,
+   "off": [
+    0.104,
+    0.081,
+    0.075,
+    0.091
+   ]
+  }
+ },
+ "wings_check": {
+  "feather_points_inside_figure": 0,
+  "nearest_feather_to_figure_m": 0.008
+ },
+ "pose": [
+  [
+   "upperarm01.L",
+   [
+    -0.001146,
+    -0.011467,
+    0.556136,
+    0.831012
+   ]
+  ],
+  [
+   "lowerarm01.L",
+   [
+    0.035219,
+    0.039552,
+    0.606128,
+    0.793602
+   ]
+  ],
+  [
+   "upperarm01.R",
+   [
+    -0.001146,
+    0.011467,
+    -0.556136,
+    0.831012
+   ]
+  ],
+  [
+   "lowerarm01.R",
+   [
+    0.035219,
+    -0.039552,
+    -0.606128,
+    0.793602
+   ]
+  ],
+  [
+   "head",
+   [
+    0.01837,
+    0.0,
+    -0.0,
+    0.999831
+   ]
+  ]
+ ],
+ "dirs": {
+  "root": [
+   0.0,
+   0.15818,
+   0.98741
+  ],
+  "pelvis.L": [
+   0.9771,
+   -0.1923,
+   -0.09112
+  ],
+  "upperleg01.L": [
+   0.07015,
+   -0.96919,
+   0.23613
+  ],
+  "upperleg02.L": [
+   0.09257,
+   -0.99494,
+   0.03892
+  ],
+  "lowerleg01.L": [
+   0.07532,
+   -0.99657,
+   -0.0342
+  ],
+  "lowerleg02.L": [
+   0.07225,
+   -0.99517,
+   -0.06645
+  ],
+  "foot.L": [
+   0.00202,
+   -0.4473,
+   0.89438
+  ],
+  "pelvis.R": [
+   -0.9771,
+   -0.1923,
+   -0.09112
+  ],
+  "upperleg01.R": [
+   -0.07015,
+   -0.96919,
+   0.23613
+  ],
+  "upperleg02.R": [
+   -0.09257,
+   -0.99494,
+   0.03892
+  ],
+  "lowerleg01.R": [
+   -0.07532,
+   -0.99657,
+   -0.0342
+  ],
+  "lowerleg02.R": [
+   -0.07225,
+   -0.99517,
+   -0.06645
+  ],
+  "foot.R": [
+   -0.00202,
+   -0.4473,
+   0.89438
+  ],
+  "spine05": [
+   0.0,
+   0.93467,
+   -0.35553
+  ],
+  "spine04": [
+   0.0,
+   0.99358,
+   0.11312
+  ],
+  "spine03": [
+   0.0,
+   0.93844,
+   -0.34543
+  ],
+  "spine02": [
+   0.0,
+   0.99199,
+   -0.12634
+  ],
+  "breast.L": [
+   0.45345,
+   -0.11338,
+   0.88404
+  ],
+  "breast.R": [
+   -0.45345,
+   -0.11338,
+   0.88404
+  ],
+  "spine01": [
+   0.0,
+   0.95098,
+   0.30926
+  ],
+  "clavicle.L": [
+   0.97868,
+   0.19735,
+   -0.05691
+  ],
+  "shoulder01.L": [
+   0.83239,
+   -0.54633,
+   -0.09305
+  ],
+  "upperarm01.L": [
+   0.2873,
+   -0.95765,
+   -0.01915
+  ],
+  "upperarm02.L": [
+   0.35309,
+   -0.93151,
+   -0.08731
+  ],
+  "lowerarm01.L": [
+   0.21288,
+   -0.96764,
+   0.13547
+  ],
+  "lowerarm02.L": [
+   0.18074,
+   -0.97813,
+   0.10297
+  ],
+  "wrist.L": [
+   0.06224,
+   -0.95605,
+   0.28651
+  ],
+  "clavicle.R": [
+   -0.97868,
+   0.19735,
+   -0.05691
+  ],
+  "shoulder01.R": [
+   -0.83239,
+   -0.54633,
+   -0.09305
+  ],
+  "upperarm01.R": [
+   -0.2873,
+   -0.95765,
+   -0.01915
+  ],
+  "upperarm02.R": [
+   -0.35309,
+   -0.93151,
+   -0.08731
+  ],
+  "lowerarm01.R": [
+   -0.21288,
+   -0.96764,
+   0.13547
+  ],
+  "lowerarm02.R": [
+   -0.18074,
+   -0.97813,
+   0.10297
+  ],
+  "wrist.R": [
+   -0.06224,
+   -0.95605,
+   0.28651
+  ],
+  "neck01": [
+   0.01068,
+   0.96451,
+   0.26384
+  ],
+  "neck02": [
+   0.03938,
+   0.97677,
+   0.21065
+  ],
+  "neck03": [
+   -0.08415,
+   0.83514,
+   0.54356
+  ],
+  "head": [
+   0.0,
+   0.99991,
+   0.01322
+  ]
+ },
+ "feet": -0.009,
+ "top": 1.7399,
+ "meshes": [
+  "daedalus_belt",
+  "daedalus_body",
+  "daedalus_eyebrow006",
+  "daedalus_eyelashes01",
+  "daedalus_frog",
+  "daedalus_frogring",
+  "daedalus_frogtab",
+  "daedalus_harness_band",
+  "daedalus_harness_shoulderL",
+  "daedalus_harness_shoulderR",
+  "daedalus_high-poly",
+  "daedalus_lining",
+  "daedalus_mallet_handle",
+  "daedalus_mallet_head",
+  "daedalus_shoes",
+  "daedalus_short02",
+  "daedalus_strapL_arm_a",
+  "daedalus_strapL_arm_b",
+  "daedalus_strapL_fore_a",
+  "daedalus_strapL_fore_b",
+  "daedalus_strapR_arm_a",
+  "daedalus_strapR_arm_b",
+  "daedalus_strapR_fore_a",
+  "daedalus_strapR_fore_b",
+  "daedalus_tunic",
+  "daedalus_tunictop",
+  "daedalus_tunictopneck",
+  "daedalus_wingL_arm",
+  "daedalus_wingL_fore",
+  "daedalus_wingL_hand",
+  "daedalus_wingL_thread_arm_lo",
+  "daedalus_wingL_thread_arm_up",
+  "daedalus_wingL_thread_fore_lo",
+  "daedalus_wingL_thread_fore_up",
+  "daedalus_wingL_thread_hand_lo",
+  "daedalus_wingL_thread_hand_up",
+  "daedalus_wingL_wax_arm",
+  "daedalus_wingL_wax_fore",
+  "daedalus_wingL_wax_hand",
+  "daedalus_wingR_arm",
+  "daedalus_wingR_fore",
+  "daedalus_wingR_hand",
+  "daedalus_wingR_thread_arm_lo",
+  "daedalus_wingR_thread_arm_up",
+  "daedalus_wingR_thread_fore_lo",
+  "daedalus_wingR_thread_fore_up",
+  "daedalus_wingR_thread_hand_lo",
+  "daedalus_wingR_thread_hand_up",
+  "daedalus_wingR_wax_arm",
+  "daedalus_wingR_wax_fore",
+  "daedalus_wingR_wax_hand"
+ ],
+ "tris": 125232
+}
